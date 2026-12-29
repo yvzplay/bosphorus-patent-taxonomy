@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this taxonomy, please cite it as below."
+title: "Bosphorus Patent Technology Taxonomy"
+type: dataset
+version: "0.1"
+date-released: 2026-05-06
+license: CC-BY-4.0
+doi: 10.5281/zenodo.20049463
+repository-code: "https://github.com/yvzplay/bosphorus-patent-taxonomy"
+authors:
+  - family-names: "Yılmaz"
+    given-names: "Yavuz"
+    orcid: "https://orcid.org/0000-0002-8132-1994"
+keywords:
+  - patent analytics
+  - NLP
+  - Bosphorus Taxonomy
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.20049464
+    description: "Version 0.1"
+preferred-citation:
+  type: report
+  title: "Bosphorus Patent Technology Taxonomy: A Dual-Perspective Framework for Application-Oriented Patent Analytics (v0.1)"
+  authors:
+    - family-names: "Yılmaz"
+      given-names: "Yavuz"
+      orcid: "https://orcid.org/0000-0002-8132-1994"
+  year: 2026
+  month: 5
+  publisher:
+    name: "Zenodo"
+  doi: 10.5281/zenodo.20049463
+  url: "https://doi.org/10.5281/zenodo.20049463"
