@@ -91,7 +91,7 @@ In practice, this makes the taxonomy useful for:
 
 ## 📂 Files in this Repository
 
-- **`Bosphorus_Taxonomy_Whitepaper_v0.1.pdf`**  
+- **`Bosphorus_Patent_Taxonomy_Whitepaper_v0.1.pdf`**  
   Technical note explaining the motivation, design principles, methodology, limitations, and full framework.
 
 - **`Bosphorus_Taxonomy_Full.xlsx`**  
@@ -100,7 +100,7 @@ In practice, this makes the taxonomy useful for:
 - **`classifier_english.ipynb`** and **`classifier_turkish.ipynb`**  
   Example implementation notebooks for automated patent classification using the `multilingual-e5` embedding model.
 
-- **`taxonomy_*.json`** and **`keywords_*.json`**  
+- **`sector_taxonomy_*.json`** and **`tech_taxonomy_*.json`**  
   Raw taxonomy and keyword data files in English and Turkish, ready for integration into machine learning or patent analytics pipelines.
 
 ---
